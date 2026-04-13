@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alpha Bank — Banking Without Limits</title>
+  
+  <link rel="icon" href="logo.png" type="image/png" />
+<meta name="description" content="Alpha Bank - Secure, Fast, Global banking for the modern world. Open your account today." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body data-page="home">
+
+<!-- Animated Background -->
+<div class="animated-bg">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+</div>
+<div class="light-streaks">
+  <div class="streak"></div>
+  <div class="streak"></div>
+  <div class="streak"></div>
+  <div class="streak"></div>
+</div>
+
+<!-- Navigation -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon"><img src="logo.png" alt="Alpha Bank logo" class="site-logo-image" /></div>
+      <span class="logo-text">Alpha<span>Bank</span></span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#dashboard">Dashboard</a></li>
+      <li class="nav-dropdown">
+        <button class="nav-dropdown-toggle" type="button">Online Banking <i class="fas fa-chevron-down"></i></button>
+        <div class="nav-dropdown-menu">
+          <a href="https://alphabank910.github.io/Dashboard/">Dashboard</a>
+          <a href="https://alphabank910.github.io/Dashboard/">Transfer</a>
+          <a href="https://alphabank910.github.io/Dashboard/">Transactions</a>
+          <a href="https://alphabank910.github.io/Dashboard/">Profile</a>
+        </div>
+      </li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <div class="theme-toggle" id="themeToggle" title="Toggle dark mode">
+        <div class="theme-toggle-thumb" id="themeThumb">☀️</div>
+      </div>
+      <a href="https://alphabank910.github.io/Dashboard/" class="btn btn-ghost" style="padding:10px 20px;font-size:0.875rem;">Login</a>
+      <a href="https://alphabank910.github.io/Dashboard/" class="btn btn-primary" style="padding:10px 20px;font-size:0.875rem;">Open Account</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav-close" id="mobileNavClose"><i class="fas fa-times"></i></button>
+  <a href="#features" onclick="closeMobileNav()">Features</a>
+  <a href="#services" onclick="closeMobileNav()">Services</a>
+  <a href="#dashboard" onclick="closeMobileNav()">Dashboard</a>
+  <div class="mobile-nav-section-title">Online Banking</div>
+  <a href="https://alphabank910.github.io/Dashboard/" onclick="closeMobileNav()">Dashboard</a>
+  <a href="https://alphabank910.github.io/Dashboard/" onclick="closeMobileNav()">Transfer</a>
+  <a href="https://alphabank910.github.io/Dashboard/" onclick="closeMobileNav()">Transactions</a>
+  <a href="https://alphabank910.github.io/Dashboard/" onclick="closeMobileNav()">Profile</a>
+  <a href="https://alphabank910.github.io/Dashboard/">Login</a>
+  <a href="https://alphabank910.github.io/Dashboard/" class="btn btn-primary btn-lg">Open Account</a>
+</div>
+
+<!-- ============================
+     HERO SECTION
+     ============================ -->
+<section class="hero section" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <!-- Text -->
+      <div class="hero-text">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Trusted by 12M+ customers worldwide
+        </div>
+        <h1>Banking<br /><span class="text-gradient">Without Limits</span></h1>
+        <p class="hero-subtitle">
+          Experience the future of finance. Secure, instant, and global — all from a single platform built for you.
+        </p>
+        <div class="hero-actions">
+          <a href="https://alphabank910.github.io/Dashboard/" class="btn btn-primary btn-lg btn-glow">
+            <i class="fas fa-rocket"></i> Open Free Account
+          </a>
+          <a href="https://alphabank910.github.io/Dashboard/" class="btn btn-ghost btn-lg">
+            <i class="fas fa-sign-in-alt"></i> Login
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat-item">
+            <div class="hero-stat-value text-gradient">$2.4T+</div>
+            <div class="hero-stat-label">Transactions Processed</div>
+          </div>
+          <div class="hero-stat-item">
+            <div class="hero-stat-value text-gradient">150+</div>
+            <div class="hero-stat-label">Countries Supported</div>
+          </div>
+          <div class="hero-stat-item">
+            <div class="hero-stat-value text-gradient">99.99%</div>
+            <div class="hero-stat-label">Uptime Guarantee</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual -->
+      <div class="hero-visual">
+        <div class="card-3d-scene">
+          <div class="floating-card card-back">
+            <div class="card-chip"></div>
+            <div class="card-number">•••• •••• •••• 8821</div>
+            <div class="card-info">
+              <div>
+                <div class="card-holder">Card Holder</div>
+                <div class="card-name">Sarah Johnson</div>
+              </div>
+              <div class="card-network">VISA</div>
+            </div>
+          </div>
+          <div class="floating-card card-main">
+            <div class="card-chip"></div>
+            <div class="card-number">•••• •••• •••• 4291</div>
+            <div class="card-info">
+              <div>
+                <div class="card-holder">Card Holder</div>
+                <div class="card-name">Alex Morrison</div>
+              </div>
+              <div class="card-network">VISA</div>
+            </div>
+          </div>
+
+          <!-- Floating elements -->
+          <div class="card-float-element float-1">
+            <div class="float-icon green"><i class="fas fa-check"></i></div>
+            <span>Payment Sent</span>
+          </div>
+          <div class="card-float-element float-2">
+            <div class="float-icon blue"><i class="fas fa-shield-alt"></i></div>
+            <span>Protected</span>
+          </div>
+          <div class="card-float-element float-3">
+            <div class="float-icon gold"><i class="fas fa-star"></i></div>
+            <span>+$1,240.00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Secure Badges Bar -->
+<div style="background: var(--bg-secondary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); padding: 16px 0; position: relative; z-index: 2;">
+  <div class="container">
+    <div style="display: flex; align-items: center; justify-content: center; gap: 48px; flex-wrap: wrap;">
+      <div style="display: flex; align-items: center; gap: 8px; color: var(--text-muted); font-size: 0.8rem; font-weight: 500;">
+        <i class="fas fa-lock" style="color: var(--primary);"></i> 256-bit SSL Encryption
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; color: var(--text-muted); font-size: 0.8rem; font-weight: 500;">
+        <i class="fas fa-shield-alt" style="color: var(--accent);"></i> FDIC Insured up to $250,000
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; color: var(--text-muted); font-size: 0.8rem; font-weight: 500;">
+        <i class="fas fa-certificate" style="color: var(--cyan);"></i> ISO 27001 Certified
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; color: var(--text-muted); font-size: 0.8rem; font-weight: 500;">
+        <i class="fas fa-award" style="color: var(--gold);"></i> Best Digital Bank 2024
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================
+     FEATURES SECTION
+     ============================ -->
+<section class="section features" id="features">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Core Features</div>
+      <h2 class="section-title">Everything you need,<br /><span class="text-gradient">in one place</span></h2>
+      <p class="section-subtitle">Designed for individuals and businesses who demand the best in digital banking.</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card reveal delay-1">
+        <div class="feature-icon icon-blue"><i class="fas fa-bolt"></i></div>
+        <h3 class="feature-title">Instant Transfers</h3>
+        <p class="feature-desc">Send money globally in seconds. No waiting, no delays. Real-time settlement across 150+ countries.</p>
+      </div>
+      <div class="feature-card reveal delay-2">
+        <div class="feature-icon icon-purple"><i class="fas fa-globe"></i></div>
+        <h3 class="feature-title">Global Payments</h3>
+        <p class="feature-desc">Pay in 50+ currencies with best-in-class exchange rates. No hidden fees, transparent pricing.</p>
+      </div>
+      <div class="feature-card reveal delay-3">
+        <div class="feature-icon icon-cyan"><i class="fas fa-brain"></i></div>
+        <h3 class="feature-title">AI Fraud Protection</h3>
+        <p class="feature-desc">Our AI monitors every transaction in real-time, blocking fraud before it affects your account.</p>
+      </div>
+      <div class="feature-card reveal delay-4">
+        <div class="feature-icon icon-gold"><i class="fas fa-headset"></i></div>
+        <h3 class="feature-title">24/7 Support</h3>
+        <p class="feature-desc">Live expert support around the clock. Chat, call, or video — always available when you need us.</p>
+      </div>
+      <div class="feature-card reveal delay-1">
+        <div class="feature-icon icon-purple"><i class="fas fa-mobile-alt"></i></div>
+        <h3 class="feature-title">Mobile First</h3>
+        <p class="feature-desc">Full-featured mobile app for iOS and Android. Manage everything from your phone, anywhere.</p>
+      </div>
+      <div class="feature-card reveal delay-2">
+        <div class="feature-icon icon-blue"><i class="fas fa-chart-line"></i></div>
+        <h3 class="feature-title">Smart Analytics</h3>
+        <p class="feature-desc">AI-powered spending insights and forecasts help you save more and spend smarter.</p>
+      </div>
+      <div class="feature-card reveal delay-3">
+        <div class="feature-icon icon-gold"><i class="fas fa-lock"></i></div>
+        <h3 class="feature-title">Bank-grade Security</h3>
+        <p class="feature-desc">256-bit encryption, biometric auth, and multi-factor authentication keep your money safe.</p>
+      </div>
+      <div class="feature-card reveal delay-4">
+        <div class="feature-icon icon-cyan"><i class="fas fa-coins"></i></div>
+        <h3 class="feature-title">Earn Rewards</h3>
+        <p class="feature-desc">Get cashback on purchases, travel rewards, and exclusive partner discounts — automatically.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     DASHBOARD PREVIEW
+     ============================ -->
+<section class="section dashboard-preview" id="dashboard">
+  <div class="container">
+    <div class="dashboard-wrapper">
+      <div class="dashboard-text reveal-left">
+        <div class="section-tag">Dashboard Preview</div>
+        <h2 class="section-title">Your finances,<br /><span class="text-gradient">beautifully clear</span></h2>
+        <p class="section-subtitle" style="max-width: 100%; margin: 0 0 32px;">
+          A clean, intuitive dashboard gives you a complete picture of your financial life — balances, transactions, analytics, and more.
+        </p>
+        <ul style="list-style: none; display: flex; flex-direction: column; gap: 16px;">
+          <li style="display: flex; gap: 12px; align-items: flex-start;">
+            <div style="width: 28px; height: 28px; border-radius: 8px; background: linear-gradient(135deg, var(--primary), var(--accent)); display: flex; align-items: center; justify-content: center; color: white; font-size: 0.7rem; flex-shrink: 0;">✓</div>
+            <div>
+              <div style="font-weight: 600; margin-bottom: 2px; font-size: 0.9rem;">Real-time balance tracking</div>
+              <div style="color: var(--text-secondary); font-size: 0.825rem;">See your account balance update instantly after every transaction</div>
+            </div>
+          </li>
+          <li style="display: flex; gap: 12px; align-items: flex-start;">
+            <div style="width: 28px; height: 28px; border-radius: 8px; background: linear-gradient(135deg, var(--accent), var(--cyan)); display: flex; align-items: center; justify-content: center; color: white; font-size: 0.7rem; flex-shrink: 0;">✓</div>
+            <div>
+              <div style="font-weight: 600; margin-bottom: 2px; font-size: 0.9rem;">Multi-currency support</div>
+              <div style="color: var(--text-secondary); font-size: 0.825rem;">USD, EUR, GBP, NGN and 50+ currencies in one account</div>
+            </div>
+          </li>
+          <li style="display: flex; gap: 12px; align-items: flex-start;">
+            <div style="width: 28px; height: 28px; border-radius: 8px; background: linear-gradient(135deg, var(--cyan), var(--primary)); display: flex; align-items: center; justify-content: center; color: white; font-size: 0.7rem; flex-shrink: 0;">✓</div>
+            <div>
+              <div style="font-weight: 600; margin-bottom: 2px; font-size: 0.9rem;">Spending analytics & charts</div>
+              <div style="color: var(--text-secondary); font-size: 0.825rem;">Beautiful charts that break down your spending by category</div>
+            </div>
+          </li>
+        </ul>
+        <div style="margin-top: 32px; display: flex; gap: 12px;">
+          <a href="https://alphabank910.github.io/Dashboard/" class="btn btn-primary">View Full Dashboard</a>
+          <a href="https://alphabank910.github.io/Dashboard/" class="btn btn-outline">Get Started Free</a>
+        </div>
+      </div>
+
+      <div class="dashboard-visual reveal-right">
+        <div class="dashboard-mock">
+          <div class="dash-header">
+            <div class="dash-dots">
+              <div class="dash-dot dot-red"></div>
+              <div class="dash-dot dot-yellow"></div>
+              <div class="dash-dot dot-green"></div>
+            </div>
+            <div class="dash-title">Alpha Bank Dashboard</div>
+            <div style="font-size: 0.7rem; color: var(--text-muted);">● Live</div>
+          </div>
+          <div class="dash-body">
+            <!-- Balance Card -->
+            <div class="dash-balance-card">
+              <div class="balance-label">Total Balance</div>
+              <div class="balance-amount">$48,291.50</div>
+              <div class="balance-row">
+                <div class="balance-stat">
+                  <div class="stat-name">Income</div>
+                  <div class="stat-val">↑ $6,200</div>
+                </div>
+                <div class="balance-stat">
+                  <div class="stat-name">Expense</div>
+                  <div class="stat-val">↓ $1,840</div>
+                </div>
+                <div class="balance-stat">
+                  <div class="stat-name">Savings</div>
+                  <div class="stat-val">+18.2%</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="dash-quick-actions">
+              <div class="quick-action">
+                <div class="qa-icon">💸</div>
+                <div class="qa-label">Send</div>
+              </div>
+              <div class="quick-action">
+                <div class="qa-icon">📥</div>
+                <div class="qa-label">Receive</div>
+              </div>
+              <div class="quick-action">
+                <div class="qa-icon">💳</div>
+                <div class="qa-label">Pay</div>
+              </div>
+              <div class="quick-action">
+                <div class="qa-icon">📊</div>
+                <div class="qa-label">Invest</div>
+              </div>
+            </div>
+
+            <!-- Mini Chart -->
+            <div class="dash-chart-area">
+              <div class="chart-header">
+                <div class="chart-title-sm">Spending Overview</div>
+                <div class="chart-badge">↑ 12.4%</div>
+              </div>
+              <div class="mini-chart">
+                <div class="chart-bar" style="height:40%"></div>
+                <div class="chart-bar" style="height:60%"></div>
+                <div class="chart-bar" style="height:45%"></div>
+                <div class="chart-bar" style="height:80%"></div>
+                <div class="chart-bar" style="height:55%"></div>
+                <div class="chart-bar" style="height:70%"></div>
+                <div class="chart-bar" style="height:90%"></div>
+                <div class="chart-bar" style="height:65%"></div>
+                <div class="chart-bar" style="height:75%"></div>
+                <div class="chart-bar" style="height:50%"></div>
+                <div class="chart-bar" style="height:85%"></div>
+                <div class="chart-bar" style="height:95%"></div>
+              </div>
+            </div>
+
+            <!-- Transactions -->
+            <div class="dash-transactions">
+              <div class="transactions-title">Recent Transactions</div>
+              <div class="transaction-item">
+                <div class="tx-icon" style="background: rgba(37,99,235,0.1);">🛒</div>
+                <div class="tx-info">
+                  <div class="tx-name">Amazon Purchase</div>
+                  <div class="tx-date">Today, 2:34 PM</div>
+                </div>
+                <div class="tx-amount negative">-$89.99</div>
+              </div>
+              <div class="transaction-item">
+                <div class="tx-icon" style="background: rgba(0,200,83,0.1);">💼</div>
+                <div class="tx-info">
+                  <div class="tx-name">Salary Deposit</div>
+                  <div class="tx-date">Yesterday</div>
+                </div>
+                <div class="tx-amount positive">+$5,200.00</div>
+              </div>
+              <div class="transaction-item">
+                <div class="tx-icon" style="background: rgba(245,158,11,0.1);">☕</div>
+                <div class="tx-info">
+                  <div class="tx-name">Starbucks</div>
+                  <div class="tx-date">2 days ago</div>
+                </div>
+                <div class="tx-amount negative">-$6.50</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     SERVICES SECTION
+     ============================ -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Our Services</div>
+      <h2 class="section-title">Solutions for every<br /><span class="text-gradient">financial need</span></h2>
+      <p class="section-subtitle">From personal savings to enterprise-grade business banking — Alpha Bank has you covered.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal delay-1">
+        <div class="service-icon-wrap icon-blue"><i class="fas fa-user" style="font-size:1.6rem; color: var(--primary);"></i></div>
+        <div class="service-content">
+          <h3>Personal Banking</h3>
+          <p>Everyday banking made effortless. Free current accounts, savings pots, instant notifications, and budgeting tools to keep you in control.</p>
+          <a href="#" class="service-link">Learn more <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="service-card reveal delay-2">
+        <div class="service-icon-wrap icon-purple"><i class="fas fa-building" style="font-size:1.6rem; color: var(--accent);"></i></div>
+        <div class="service-content">
+          <h3>Business Banking</h3>
+          <p>Complete business solutions — multi-user accounts, expense management, payroll, invoicing, and dedicated relationship managers.</p>
+          <a href="#" class="service-link">Learn more <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="service-card reveal delay-3">
+        <div class="service-icon-wrap icon-gold"><i class="fas fa-hand-holding-usd" style="font-size:1.6rem; color: var(--gold);"></i></div>
+        <div class="service-content">
+          <h3>Loans & Credit</h3>
+          <p>Competitive rates, instant decisions. Personal loans from $1,000, mortgages, auto loans, and business credit lines with flexible terms.</p>
+          <a href="#" class="service-link">Learn more <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="service-card reveal delay-4">
+        <div class="service-icon-wrap icon-cyan"><i class="fas fa-chart-pie" style="font-size:1.6rem; color: var(--cyan);"></i></div>
+        <div class="service-content">
+          <h3>Investment Solutions</h3>
+          <p>Grow your wealth with curated portfolios, ETFs, crypto vaults, and AI-driven investment recommendations tailored to your goals.</p>
+          <a href="#" class="service-link">Learn more <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     LIVE STATISTICS
+     ============================ -->
+<section class="section stats-section" id="about">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-card reveal delay-1">
+        <div class="stat-icon-lg">👥</div>
+        <div class="stat-number" data-target="12000000" data-suffix="M+">0</div>
+        <div class="stat-label">Customers Served</div>
+      </div>
+      <div class="stat-card reveal delay-2">
+        <div class="stat-icon-lg">💳</div>
+        <div class="stat-number" data-target="2400000000000" data-suffix="T+" data-prefix="$">0</div>
+        <div class="stat-label">Transactions Processed</div>
+      </div>
+      <div class="stat-card reveal delay-3">
+        <div class="stat-icon-lg">🌍</div>
+        <div class="stat-number" data-target="150" data-suffix="+">0</div>
+        <div class="stat-label">Countries Supported</div>
+      </div>
+      <div class="stat-card reveal delay-4">
+        <div class="stat-icon-lg">⭐</div>
+        <div class="stat-number" data-target="99" data-suffix="%">0</div>
+        <div class="stat-label">Customer Satisfaction</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     TESTIMONIALS
+     ============================ -->
+<section class="section testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Customer Stories</div>
+      <h2 class="section-title">Loved by millions<br /><span class="text-gradient">worldwide</span></h2>
+      <p class="section-subtitle">See why 12 million customers chose Alpha Bank as their primary financial partner.</p>
+    </div>
+
+    <div class="testimonial-carousel">
+      <div class="testimonial-track" id="testimonialTrack">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Alpha Bank completely transformed how I manage my international business payments. The instant transfers and zero hidden fees have saved me thousands every month."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AM</div>
+            <div>
+              <div class="author-name">Alex Morrison</div>
+              <div class="author-role">CEO, TechVentures Ltd · New York, USA</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The AI fraud protection caught three suspicious transactions I didn't even notice. The security features are world-class, and the app is simply beautiful to use."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SJ</div>
+            <div>
+              <div class="author-name">Sarah Johnson</div>
+              <div class="author-role">Financial Analyst · London, UK</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Opening my business account took under 5 minutes. The multi-currency feature is a game-changer for our e-commerce operation across Europe and Africa."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">EO</div>
+            <div>
+              <div class="author-name">Emmanuel Okafor</div>
+              <div class="author-role">Entrepreneur · Lagos, Nigeria</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The investment dashboard is incredible. I've been able to diversify my portfolio across ETFs and crypto all within one seamless app. Returns have been fantastic."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MK</div>
+            <div>
+              <div class="author-name">Marie Kuznetsova</div>
+              <div class="author-role">Investment Manager · Berlin, Germany</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"24/7 customer support that actually works. I had a payment issue at midnight during my trip to Japan — solved in 4 minutes. That kind of service is unmatched."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">DL</div>
+            <div>
+              <div class="author-name">David Lim</div>
+              <div class="author-role">Software Engineer · Singapore</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The spending analytics helped me cut my monthly expenses by 22%. The visual breakdown of categories makes budgeting easy and even enjoyable."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AP</div>
+            <div>
+              <div class="author-name">Aisha Patel</div>
+              <div class="author-role">Marketing Director · Dubai, UAE</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-controls">
+      <button class="carousel-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+      <div class="carousel-dots" id="carouselDots"></div>
+      <button class="carousel-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- Currency Converter Strip -->
+<div style="background: var(--bg-secondary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); padding: 40px 0; position: relative; z-index: 2;">
+  <div class="container">
+    <div style="text-align: center; margin-bottom: 24px;">
+      <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 8px;">Live Currency Converter</h3>
+      <p style="font-size: 0.875rem; color: var(--text-secondary);">Real-time exchange rates powered by Alpha Bank</p>
+    </div>
+    <div style="display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap;">
+      <div style="display: flex; gap: 8px; align-items: center;">
+        <input type="number" id="currencyInput" value="100" style="width: 100px; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border-color); background: var(--bg-card); color: var(--text-primary); font-size: 0.9rem; font-family: inherit;" />
+        <select id="fromCurrency" style="padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border-color); background: var(--bg-card); color: var(--text-primary); font-size: 0.9rem; font-family: inherit; cursor: pointer;">
+          <option value="USD">🇺🇸 USD</option>
+          <option value="EUR">🇪🇺 EUR</option>
+          <option value="GBP">🇬🇧 GBP</option>
+          <option value="NGN">🇳🇬 NGN</option>
+          <option value="JPY">🇯🇵 JPY</option>
+        </select>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px;">
+        <button onclick="swapCurrencies()" style="width: 36px; height: 36px; border-radius: 50%; background: linear-gradient(135deg, var(--primary), var(--accent)); color: white; border: none; cursor: pointer; font-size: 1rem; display: flex; align-items: center; justify-content: center; transition: transform 0.3s ease;" onmouseover="this.style.transform='rotate(180deg)'" onmouseout="this.style.transform='rotate(0deg)'">⇄</button>
+      </div>
+      <div style="display: flex; gap: 8px; align-items: center;">
+        <select id="toCurrency" style="padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border-color); background: var(--bg-card); color: var(--text-primary); font-size: 0.9rem; font-family: inherit; cursor: pointer;">
+          <option value="EUR">🇪🇺 EUR</option>
+          <option value="USD">🇺🇸 USD</option>
+          <option value="GBP">🇬🇧 GBP</option>
+          <option value="NGN">🇳🇬 NGN</option>
+          <option value="JPY">🇯🇵 JPY</option>
+        </select>
+        <div id="convertedAmount" style="min-width: 120px; padding: 10px 14px; border-radius: 10px; background: linear-gradient(135deg, rgba(37,99,235,0.1), rgba(124,58,237,0.1)); border: 1px solid rgba(37,99,235,0.2); font-weight: 700; font-size: 0.9rem; color: var(--primary);">92.84 EUR</div>
+      </div>
+      <button onclick="convertCurrency()" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.85rem;">Convert</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============================
+     CTA SECTION
+     ============================ -->
+<section class="section cta-section" id="contact">
+  <div class="container">
+    <div class="cta-card reveal">
+      <h2 class="cta-title">Ready to join <span class="text-gradient">Alpha Bank</span>?</h2>
+      <p class="cta-text">Open your free account in less than 3 minutes. No paperwork. No hidden fees. Start banking the smart way today.</p>
+      <div class="cta-actions">
+        <a href="https://alphabank910.github.io/Dashboard/" class="btn btn-primary btn-lg btn-glow">
+          <i class="fas fa-rocket"></i> Open Free Account
+        </a>
+        <a href="#" class="btn btn-ghost btn-lg" onclick="showToast('Our team will contact you soon!', 'info'); return false;">
+          <i class="fas fa-phone"></i> Talk to Sales
+        </a>
+      </div>
+      <div style="margin-top: 32px; display: flex; gap: 32px; justify-content: center; flex-wrap: wrap;">
+        <span style="font-size: 0.8rem; color: var(--text-muted);"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 6px;"></i>No monthly fees</span>
+        <span style="font-size: 0.8rem; color: var(--text-muted);"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 6px;"></i>Instant account opening</span>
+        <span style="font-size: 0.8rem; color: var(--text-muted);"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 6px;"></i>FDIC Insured</span>
+        <span style="font-size: 0.8rem; color: var(--text-muted);"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 6px;"></i>Cancel anytime</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     FOOTER
+     ============================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-icon" style="width:36px;height:36px;font-size:1rem;"><i class="fas fa-bolt"></i></div>
+          <span>Alpha<span style="color:var(--primary);">Bank</span></span>
+        </div>
+        <p class="footer-desc">The future of banking is here. Secure, fast, and borderless — designed for the modern world.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#">Personal Banking</a></li>
+          <li><a href="#">Business Banking</a></li>
+          <li><a href="#">Alpha Card</a></li>
+          <li><a href="#">Savings Accounts</a></li>
+          <li><a href="#">Investments</a></li>
+          <li><a href="#">Loans & Credit</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Investors</a></li>
+          <li><a href="#">Partners</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Security</a></li>
+          <li><a href="#">Status</a></li>
+          <li><a href="#" onclick="showToast('Opening live chat...', 'info'); return false;">Live Chat</a></li>
+          <li><a href="#">API Docs</a></li>
+          <li><a href="#">Community</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2024 Alpha Bank. All rights reserved. FDIC Insured.</div>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+        <a href="#">Licenses</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Toast Container -->
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- Page Loader -->
+<div id="pageLoader" style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: var(--bg-primary); z-index: 99999; display: flex; align-items: center; justify-content: center; transition: opacity 0.5s ease;">
+  <div style="text-align: center;">
+    <div style="width: 60px; height: 60px; margin: 0 auto 16px; background: linear-gradient(135deg, var(--primary), var(--accent)); border-radius: 16px; display: flex; align-items: center; justify-content: center; animation: logoPulse 1s ease-in-out infinite; overflow:hidden;"><img src="logo.png" alt="Alpha Bank logo" class="site-logo-image" style="width:68%;height:68%;object-fit:contain;" /></div>
+    <div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.2rem; margin-bottom: 8px;">AlphaBank</div>
+    <div style="width: 200px; height: 3px; background: var(--border-color); border-radius: 2px; overflow: hidden; margin: 0 auto;">
+      <div id="loaderBar" style="height: 100%; background: linear-gradient(90deg, var(--primary), var(--accent)); width: 0%; transition: width 0.1s linear; border-radius: 2px;"></div>
+    </div>
+  </div>
+</div>
+
+<script src="supabase.js"></script>
+<script src="auth.js"></script>
+<script src="transactions.js"></script>
+<script src="script.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

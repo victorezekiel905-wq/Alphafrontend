@@ -1,0 +1,192 @@
+/* ===========================
+   Alpha Bank - Admin CSS
+   =========================== */
+
+/* Admin sidebar special colors */
+.sidebar .nav-section-label { color: var(--text-muted); }
+
+/* Fraud alert items */
+.fraud-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(255,68,68,0.05);
+  border: 1px solid rgba(255,68,68,0.15);
+  transition: all 0.3s ease;
+}
+.fraud-item:hover { background: rgba(255,68,68,0.08); }
+
+.fraud-icon {
+  width: 36px; height: 36px;
+  border-radius: 8px;
+  background: rgba(255,68,68,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+.fraud-info { flex: 1; }
+.fraud-name { font-size: 0.8rem; font-weight: 600; }
+.fraud-desc { font-size: 0.7rem; color: var(--text-muted); margin-top: 1px; }
+.fraud-amount { font-size: 0.82rem; font-weight: 700; color: #FF4444; }
+
+/* Signup item */
+.signup-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+.signup-item:last-child { border-bottom: none; }
+.signup-avatar {
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.signup-name { font-size: 0.82rem; font-weight: 600; flex: 1; }
+.signup-time { font-size: 0.7rem; color: var(--text-muted); }
+
+/* System status */
+.system-status-item {
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--bg-glass);
+  border: 1px solid var(--border-color);
+  text-align: center;
+}
+.system-status-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  margin: 0 auto 8px;
+  animation: pulse 2s ease-in-out infinite;
+}
+.dot-operational { background: #00C853; box-shadow: 0 0 8px rgba(0,200,83,0.5); }
+.dot-degraded { background: var(--gold); box-shadow: 0 0 8px rgba(245,158,11,0.5); }
+.dot-down { background: #FF4444; box-shadow: 0 0 8px rgba(255,68,68,0.5); }
+.system-name { font-size: 0.75rem; font-weight: 600; margin-bottom: 4px; }
+.system-uptime { font-size: 0.7rem; color: var(--text-muted); }
+
+/* Risk badges */
+.risk-badge {
+  padding: 2px 8px;
+  border-radius: 5px;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+.risk-low { background: rgba(0,200,83,0.1); color: #00C853; }
+.risk-medium { background: rgba(245,158,11,0.1); color: var(--gold); }
+.risk-high { background: rgba(255,68,68,0.1); color: #FF4444; }
+
+/* Action btn group */
+.action-btns {
+  display: flex;
+  gap: 4px;
+}
+.action-btn {
+  width: 28px; height: 28px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-glass);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  cursor: pointer;
+  color: var(--text-secondary);
+  transition: all 0.2s ease;
+}
+.action-btn:hover { border-color: var(--primary); color: var(--primary); }
+.action-btn.danger:hover { border-color: #FF4444; color: #FF4444; }
+
+
+/* Premium realism image enhancements */
+body[data-page="admin"] .dash-content {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+body[data-page="admin"] .dash-content::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('branch-support.jpeg') center top/cover no-repeat;
+  opacity: 0.055;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body[data-page="admin"] .dash-content > * {
+  position: relative;
+  z-index: 1;
+}
+
+body[data-page="admin"] .balance-card,
+body[data-page="admin"] .chart-card,
+body[data-page="admin"] .section-card,
+.fraud-item,
+.signup-item,
+.system-status-item {
+  position: relative;
+  overflow: hidden;
+}
+
+body[data-page="admin"] .balance-card::after {
+  content: '';
+  position: absolute;
+  right: -14px;
+  bottom: -18px;
+  width: 118px;
+  height: 118px;
+  background: url('hq-exterior.jpeg') center/cover no-repeat;
+  opacity: 0.08;
+  border-radius: 18px;
+  pointer-events: none;
+}
+
+body[data-page="admin"] .chart-card::after {
+  content: '';
+  position: absolute;
+  right: -22px;
+  top: -22px;
+  width: 150px;
+  height: 150px;
+  background: url('collage-service.jpeg') center/cover no-repeat;
+  opacity: 0.06;
+  border-radius: 24px;
+  pointer-events: none;
+}
+
+.fraud-item::after,
+.signup-item::after,
+.system-status-item::after {
+  content: '';
+  position: absolute;
+  right: -8px;
+  bottom: -8px;
+  width: 72px;
+  height: 72px;
+  background: url('logo.png') center/58% no-repeat;
+  opacity: 0.10;
+  pointer-events: none;
+}
+
+@media (max-width: 900px) {
+  body[data-page="admin"] .balance-card::after,
+  body[data-page="admin"] .chart-card::after {
+    width: 110px;
+    height: 110px;
+    opacity: 0.05;
+  }
+}

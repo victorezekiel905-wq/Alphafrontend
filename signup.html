@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open Account — Alpha Bank</title>
+  
+  <link rel="icon" href="logo.png" type="image/png" />
+<link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="auth.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body data-page="signup">
+<div class="animated-bg">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+</div>
+
+<div style="position: fixed; top: 20px; right: 20px; z-index: 1000;">
+  <div class="theme-toggle" id="themeToggle">
+    <div class="theme-toggle-thumb" id="themeThumb">☀️</div>
+  </div>
+</div>
+
+<div class="auth-page">
+  <!-- Left Branding Panel -->
+  <div class="auth-left">
+    <div class="auth-brand">
+      <a href="index.html" class="auth-logo">
+        <div class="auth-logo-icon"><img src="logo.png" alt="Alpha Bank logo" class="site-logo-image" /></div>
+        <div class="auth-logo-text">Alpha<span>Bank</span></div>
+      </a>
+      <h1 class="auth-headline">Join 12M+<br />people who<br /><span>bank smarter</span></h1>
+      <p class="auth-subtext">Open your free account in under 3 minutes. No paperwork. No hidden fees. Full banking power from day one.</p>
+
+      <ul class="auth-features-list">
+        <li><div class="auth-feature-check">✓</div> Free account forever — no monthly fees</li>
+        <li><div class="auth-feature-check">✓</div> Instant virtual debit card on signup</li>
+        <li><div class="auth-feature-check">✓</div> Transfers to 150+ countries</li>
+        <li><div class="auth-feature-check">✓</div> Up to 4.8% APY on savings</li>
+        <li><div class="auth-feature-check">✓</div> FDIC insured up to $250,000</div></li>
+      </ul>
+    </div>
+
+    <div style="position: relative; z-index: 2; margin: 32px 0;">
+      <div style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; padding: 20px;">
+        <div style="font-size: 0.75rem; color: rgba(255,255,255,0.5); margin-bottom: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">New customers get</div>
+        <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+          <div style="text-align: center; flex: 1;">
+            <div style="font-size: 1.4rem; font-weight: 900; color: #60A5FA; font-family: 'Space Grotesk', sans-serif;">$50</div>
+            <div style="font-size: 0.72rem; color: rgba(255,255,255,0.5);">Welcome Bonus</div>
+          </div>
+          <div style="text-align: center; flex: 1;">
+            <div style="font-size: 1.4rem; font-weight: 900; color: #A78BFA; font-family: 'Space Grotesk', sans-serif;">4.8%</div>
+            <div style="font-size: 0.72rem; color: rgba(255,255,255,0.5);">APY Savings</div>
+          </div>
+          <div style="text-align: center; flex: 1;">
+            <div style="font-size: 1.4rem; font-weight: 900; color: #34D399; font-family: 'Space Grotesk', sans-serif;">2%</div>
+            <div style="font-size: 0.72rem; color: rgba(255,255,255,0.5);">Cashback</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="auth-left-footer">
+      <div class="auth-security">
+        <div class="auth-sec-item"><i class="fas fa-lock"></i> 256-bit SSL</div>
+        <div class="auth-sec-item"><i class="fas fa-shield-alt"></i> FDIC Insured</div>
+        <div class="auth-sec-item"><i class="fas fa-award"></i> Regulated</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right Form Panel -->
+  <div class="auth-right">
+    <div class="auth-form-container">
+      <!-- Step Indicator -->
+      <div class="signup-steps" id="stepIndicator">
+        <div class="step active" id="step1">
+          <div class="step-circle">1</div>
+          <div class="step-label">Personal</div>
+        </div>
+        <div class="step" id="step2">
+          <div class="step-circle">2</div>
+          <div class="step-label">Security</div>
+        </div>
+        <div class="step" id="step3">
+          <div class="step-circle">3</div>
+          <div class="step-label">Verify</div>
+        </div>
+      </div>
+
+      <!-- Step 1: Personal Info -->
+      <div id="stepForm1">
+        <div class="auth-form-header">
+          <h2 class="auth-form-title">Create your account</h2>
+          <p class="auth-form-subtitle">Start with your personal details</p>
+        </div>
+
+        <div class="social-auth">
+          <button class="social-auth-btn" onclick="handleSocialAuth('Google')">
+            <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+            Sign up with Google
+          </button>
+          <button class="social-auth-btn" onclick="handleSocialAuth('Apple')">
+            <i class="fab fa-apple" style="font-size: 1.1rem;"></i> Sign up with Apple
+          </button>
+        </div>
+
+        <div class="auth-divider">
+          <div class="auth-divider-line"></div>
+          <div class="auth-divider-text">or fill in the form</div>
+          <div class="auth-divider-line"></div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">First Name</label>
+            <div class="form-input-wrap">
+              <input type="text" class="form-input" id="firstName" placeholder="John" required />
+              <i class="fas fa-user form-input-icon"></i>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Last Name</label>
+            <div class="form-input-wrap">
+              <input type="text" class="form-input" id="lastName" placeholder="Smith" required />
+              <i class="fas fa-user form-input-icon"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <div class="form-input-wrap">
+            <input type="email" class="form-input" id="signupEmail" placeholder="john@example.com" required />
+            <i class="fas fa-envelope form-input-icon"></i>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Phone Number</label>
+          <div class="form-input-wrap">
+            <input type="tel" class="form-input" id="phone" placeholder="+1 (555) 000-0000" />
+            <i class="fas fa-phone form-input-icon"></i>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Country of Residence</label>
+          <div class="form-input-wrap">
+            <select class="form-input" id="country" style="padding-left:40px;">
+              <option value="">Select your country</option>
+              <option value="US">🇺🇸 United States</option>
+              <option value="GB">🇬🇧 United Kingdom</option>
+              <option value="NG">🇳🇬 Nigeria</option>
+              <option value="DE">🇩🇪 Germany</option>
+              <option value="JP">🇯🇵 Japan</option>
+              <option value="SG">🇸🇬 Singapore</option>
+              <option value="AE">🇦🇪 United Arab Emirates</option>
+              <option value="CA">🇨🇦 Canada</option>
+              <option value="AU">🇦🇺 Australia</option>
+              <option value="FR">🇫🇷 France</option>
+            </select>
+            <i class="fas fa-globe form-input-icon"></i>
+          </div>
+        </div>
+
+        <button class="auth-submit" onclick="goToStep(2)">
+          Continue <i class="fas fa-arrow-right" style="margin-left: 4px;"></i>
+        </button>
+
+        <div class="auth-switch">Already have an account? <a href="https://alphabank910.github.io/Dashboard/">Sign in</a></div>
+      </div>
+
+      <!-- Step 2: Security -->
+      <div id="stepForm2" style="display: none;">
+        <div class="auth-form-header">
+          <h2 class="auth-form-title">Set up security</h2>
+          <p class="auth-form-subtitle">Create a strong password to protect your account</p>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Create Password</label>
+          <div class="form-input-wrap">
+            <input type="password" class="form-input" id="newPassword" placeholder="Min 8 characters" oninput="checkPasswordStrength(this.value)" />
+            <i class="fas fa-lock form-input-icon"></i>
+            <i class="fas fa-eye form-input-icon-right" onclick="togglePassword('newPassword', this)"></i>
+          </div>
+          <div class="password-strength" id="strengthBar">
+            <div class="strength-bar" id="sb1"></div>
+            <div class="strength-bar" id="sb2"></div>
+            <div class="strength-bar" id="sb3"></div>
+            <div class="strength-bar" id="sb4"></div>
+            <span class="strength-label" id="strengthLabel">Enter password</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Confirm Password</label>
+          <div class="form-input-wrap">
+            <input type="password" class="form-input" id="confirmPassword" placeholder="Repeat your password" />
+            <i class="fas fa-lock form-input-icon"></i>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Account Type</label>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+            <label style="cursor: pointer;">
+              <input type="radio" name="accountType" value="personal" style="display: none;" id="personalType" checked />
+              <div class="account-type-card" id="personalCard" onclick="selectAccountType('personal')" style="padding: 16px; border-radius: 12px; border: 2px solid var(--primary); background: rgba(37,99,235,0.05); text-align: center; transition: all 0.3s ease;">
+                <div style="font-size: 1.5rem; margin-bottom: 6px;">👤</div>
+                <div style="font-size: 0.82rem; font-weight: 700;">Personal</div>
+                <div style="font-size: 0.7rem; color: var(--text-muted);">For individuals</div>
+              </div>
+            </label>
+            <label style="cursor: pointer;">
+              <input type="radio" name="accountType" value="business" style="display: none;" id="businessType" />
+              <div class="account-type-card" id="businessCard" onclick="selectAccountType('business')" style="padding: 16px; border-radius: 12px; border: 2px solid var(--border-color); background: var(--bg-glass); text-align: center; transition: all 0.3s ease;">
+                <div style="font-size: 1.5rem; margin-bottom: 6px;">🏢</div>
+                <div style="font-size: 0.82rem; font-weight: 700;">Business</div>
+                <div style="font-size: 0.7rem; color: var(--text-muted);">For companies</div>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-check">
+          <input type="checkbox" class="form-checkbox" id="agreeTerms" />
+          <label class="form-check-label" for="agreeTerms">
+            I agree to the <a href="#">Terms of Service</a>, <a href="#">Privacy Policy</a>, and <a href="#">Cookie Policy</a>
+          </label>
+        </div>
+
+        <div style="display: flex; gap: 12px;">
+          <button class="btn btn-ghost" onclick="goToStep(1)" style="flex: 0 0 auto; padding: 14px 20px; border-radius: 12px; font-weight: 600;">
+            <i class="fas fa-arrow-left"></i>
+          </button>
+          <button class="auth-submit" onclick="goToStep(3)" style="margin: 0; flex: 1;">
+            Continue <i class="fas fa-arrow-right" style="margin-left: 4px;"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Step 3: Verification -->
+      <div id="stepForm3" style="display: none;">
+        <div class="auth-form-header">
+          <h2 class="auth-form-title">Verify your email</h2>
+          <p class="auth-form-subtitle">We sent a 6-digit code to <strong id="verifyEmail">your email</strong></p>
+        </div>
+
+        <div style="text-align: center; padding: 20px 0;">
+          <div style="font-size: 3rem; margin-bottom: 16px; animation: floatBounce1 3s ease-in-out infinite;">📧</div>
+          <p style="font-size: 0.875rem; color: var(--text-secondary); margin-bottom: 24px;">Enter the verification code below</p>
+
+          <div class="otp-inputs">
+            <input type="text" class="otp-input" maxlength="1" oninput="otpInput(this, 0)" onkeydown="otpKeydown(event, 0)" />
+            <input type="text" class="otp-input" maxlength="1" oninput="otpInput(this, 1)" onkeydown="otpKeydown(event, 1)" />
+            <input type="text" class="otp-input" maxlength="1" oninput="otpInput(this, 2)" onkeydown="otpKeydown(event, 2)" />
+            <input type="text" class="otp-input" maxlength="1" oninput="otpInput(this, 3)" onkeydown="otpKeydown(event, 3)" />
+            <input type="text" class="otp-input" maxlength="1" oninput="otpInput(this, 4)" onkeydown="otpKeydown(event, 4)" />
+            <input type="text" class="otp-input" maxlength="1" oninput="otpInput(this, 5)" onkeydown="otpKeydown(event, 5)" />
+          </div>
+
+          <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 8px;">
+            Didn't get the code? <span id="resendTimer" style="color: var(--text-muted);">Resend in 45s</span>
+          </p>
+          <button id="resendBtn" onclick="resendCode()" style="display: none; background: none; border: none; color: var(--primary); font-weight: 600; cursor: pointer; font-size: 0.85rem; font-family: inherit; padding: 4px 8px; transition: opacity 0.3s ease;" onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">Resend Code</button>
+        </div>
+
+        <button class="auth-submit" id="verifyBtn" onclick="completeSignup()">
+          Verify & Create Account 🚀
+        </button>
+
+        <div style="text-align: center; font-size: 0.78rem; color: var(--text-muted); margin-top: 12px;">
+          <i class="fas fa-lock" style="margin-right: 4px;"></i> Your information is encrypted and secure
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast-container" id="toastContainer"></div>
+
+<script src="supabase.js"></script>
+<script src="auth.js"></script>
+<script src="transactions.js"></script>
+<script src="script.js"></script>
+<script>
+  // Theme
+  const savedTheme = localStorage.getItem('alphabank-theme') || 'light';
+  document.documentElement.setAttribute('data-theme', savedTheme);
+  const tt = document.getElementById('themeToggle');
+  const th = document.getElementById('themeThumb');
+  if (savedTheme === 'dark') { tt.classList.add('dark'); th.textContent = '🌙'; }
+  tt.addEventListener('click', () => {
+    const c = document.documentElement.getAttribute('data-theme');
+    const next = c === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('alphabank-theme', next);
+    tt.classList.toggle('dark', next === 'dark');
+    th.textContent = next === 'dark' ? '🌙' : '☀️';
+  });
+
+  function showToast(message, type = 'info') {
+    const container = document.getElementById('toastContainer');
+    const icons = { success: '✅', error: '❌', info: 'ℹ️' };
+    const toast = document.createElement('div');
+    toast.className = `toast ${type}`;
+    toast.innerHTML = `<span class="toast-icon">${icons[type]}</span><span class="toast-msg">${message}</span>`;
+    container.appendChild(toast);
+    setTimeout(() => { toast.classList.add('removing'); setTimeout(() => toast.remove(), 300); }, 3500);
+  }
+
+  function handleSocialAuth(provider) { showToast(`${provider} sign-up coming soon!`, 'info'); }
+
+  let currentStep = 1;
+  function goToStep(step) {
+    if (step === 2) {
+      const fn = document.getElementById('firstName').value.trim();
+      const ln = document.getElementById('lastName').value.trim();
+      const em = document.getElementById('signupEmail').value.trim();
+      if (!fn || !ln || !em) { showToast('Please fill in all required fields', 'error'); return; }
+      if (!em.includes('@')) { showToast('Please enter a valid email address', 'error'); return; }
+    }
+    if (step === 3) {
+      const pw = document.getElementById('newPassword').value;
+      const cp = document.getElementById('confirmPassword').value;
+      const ag = document.getElementById('agreeTerms').checked;
+      if (!pw || pw.length < 8) { showToast('Password must be at least 8 characters', 'error'); return; }
+      if (pw !== cp) { showToast('Passwords do not match', 'error'); return; }
+      if (!ag) { showToast('Please agree to the Terms of Service', 'error'); return; }
+      const em = document.getElementById('signupEmail').value;
+      const masked = em.replace(/(.{2})(.*)(@.*)/, '$1***$3');
+      document.getElementById('verifyEmail').textContent = masked;
+      startResendTimer();
+    }
+
+    document.getElementById(`stepForm${currentStep}`).style.display = 'none';
+    document.getElementById(`stepForm${step}`).style.display = 'block';
+    document.getElementById(`step${currentStep}`).classList.remove('active');
+    if (step > currentStep) document.getElementById(`step${currentStep}`).classList.add('done');
+    document.getElementById(`step${step}`).classList.add('active');
+    currentStep = step;
+  }
+
+  function checkPasswordStrength(pwd) {
+    const bars = ['sb1','sb2','sb3','sb4'];
+    const label = document.getElementById('strengthLabel');
+    bars.forEach(b => { const el = document.getElementById(b); el.classList.remove('weak','medium','strong'); });
+
+    if (!pwd) { label.textContent = 'Enter password'; return; }
+    let score = 0;
+    if (pwd.length >= 8) score++;
+    if (/[A-Z]/.test(pwd)) score++;
+    if (/[0-9]/.test(pwd)) score++;
+    if (/[^A-Za-z0-9]/.test(pwd)) score++;
+
+    const levels = { 1: ['weak','Weak'], 2: ['medium','Fair'], 3: ['medium','Good'], 4: ['strong','Strong'] };
+    const [cls, txt] = levels[score] || ['weak','Weak'];
+    for (let i = 0; i < score; i++) document.getElementById(bars[i]).classList.add(cls);
+    label.textContent = txt;
+    label.style.color = { weak: '#FF4444', medium: '#F59E0B', strong: '#00C853' }[cls];
+  }
+
+  function selectAccountType(type) {
+    const pc = document.getElementById('personalCard');
+    const bc = document.getElementById('businessCard');
+    if (type === 'personal') {
+      pc.style.borderColor = 'var(--primary)'; pc.style.background = 'rgba(37,99,235,0.05)';
+      bc.style.borderColor = 'var(--border-color)'; bc.style.background = 'var(--bg-glass)';
+    } else {
+      bc.style.borderColor = 'var(--accent)'; bc.style.background = 'rgba(124,58,237,0.05)';
+      pc.style.borderColor = 'var(--border-color)'; pc.style.background = 'var(--bg-glass)';
+    }
+  }
+
+  function togglePassword(id, icon) {
+    const input = document.getElementById(id);
+    input.type = input.type === 'password' ? 'text' : 'password';
+    icon.classList.toggle('fa-eye'); icon.classList.toggle('fa-eye-slash');
+  }
+
+  // OTP
+  const otpInputs = document.querySelectorAll('.otp-input');
+  function otpInput(el, idx) {
+    el.value = el.value.replace(/[^0-9]/g, '');
+    if (el.value && idx < otpInputs.length - 1) otpInputs[idx + 1].focus();
+  }
+  function otpKeydown(e, idx) {
+    if (e.key === 'Backspace' && !otpInputs[idx].value && idx > 0) {
+      otpInputs[idx - 1].focus();
+    }
+  }
+
+  let resendCountdown;
+  function startResendTimer() {
+    let seconds = 45;
+    const timerEl = document.getElementById('resendTimer');
+    const resendBtn = document.getElementById('resendBtn');
+    timerEl.style.display = 'inline';
+    resendBtn.style.display = 'none';
+    clearInterval(resendCountdown);
+    resendCountdown = setInterval(() => {
+      seconds--;
+      timerEl.textContent = `Resend in ${seconds}s`;
+      if (seconds <= 0) {
+        clearInterval(resendCountdown);
+        timerEl.style.display = 'none';
+        resendBtn.style.display = 'inline';
+      }
+    }, 1000);
+  }
+  function resendCode() { showToast('Verification code resent!', 'success'); startResendTimer(); }
+
+  function completeSignup() {
+    const otp = Array.from(otpInputs).map(i => i.value).join('');
+    if (otp.length < 6) { showToast('Please enter the complete 6-digit code', 'error'); return; }
+    const btn = document.getElementById('verifyBtn');
+    btn.innerHTML = '<span class="spinner"></span> Creating your account...';
+    btn.classList.add('loading');
+    setTimeout(() => {
+      const firstName = document.getElementById('firstName').value.trim();
+      const lastName = document.getElementById('lastName').value.trim();
+      const signupEmail = document.getElementById('signupEmail').value.trim();
+      const accountType = document.querySelector('input[name="accountType"]:checked')?.value || 'personal';
+      window.AlphaBankAuth && window.AlphaBankAuth.setSession({
+        email: signupEmail,
+        role: 'user',
+        name: `${firstName} ${lastName}`.trim(),
+        initials: `${(firstName[0] || 'A')}${(lastName[0] || 'B')}`.toUpperCase(),
+        accountType
+      });
+      showToast('Account created successfully! Welcome to Alpha Bank! 🎉', 'success');
+      setTimeout(() => {
+        document.body.style.opacity = '0';
+        document.body.style.transition = 'opacity 0.3s ease';
+        setTimeout(() => { window.location.href = 'https://alphabank910.github.io/Dashboard/'; }, 300);
+      }, 1500);
+    }, 2000);
+  }
+</script>
+</body>
+</html>
